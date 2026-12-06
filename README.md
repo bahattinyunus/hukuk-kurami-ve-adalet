@@ -463,3 +463,7 @@ GitHub. https://github.com/arch-yunus/hukuk-kurami-ve-adalet
 **[🌐 İnteraktif Bilgi Portalını Başlat (index.html)](index.html)** • **[🕊️ Adalet Aforizmaları Antolojisi](04-kaynakca-ve-okuma-listesi/adalet-ve-hukuk-aforizmalari-antolojisi.md)** • **[📜 Latince Sözlük](04-kaynakca-ve-okuma-listesi/kavramlar-ve-latince-hukuk-terimleri-sozlugu.md)**
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
